@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diya Tantia — Brand Partnerships Executive · Monk-E</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:     #F5F2EC;
+  --ink:    #1A1714;
+  --mid:    #6B6760;
+  --faint:  #D8D4CC;
+  --line:   #C4BFB5;
+  --orange: #E8460A;
+  --orange2:#FF6B35;
+  --cream:  #EDE9E0;
+  --card:   #FFFFFF;
+  --sand:   #E0D9CE;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'DM Mono', monospace;
+  font-weight: 300;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ─── TICKER ─── */
+.ticker {
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 8px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.t-track { display:inline-block; animation: roll 30s linear infinite; }
+@keyframes roll { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* ─── HERO ─── */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 88vh;
+  border-bottom: 1px solid var(--ink);
+}
+
+.hero-left {
+  padding: 56px 52px 52px;
+  border-right: 1px solid var(--ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--ink);
+  color: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-left::before {
+  content: '';
+  position: absolute;
+  top: -120px; right: -120px;
+  width: 380px; height: 380px;
+  border-radius: 50%;
+  border: 1px solid rgba(245,242,236,0.07);
+}
+.hero-left::after {
+  content: '';
+  position: absolute;
+  bottom: 60px; left: -80px;
+  width: 220px; height: 220px;
+  border-radius: 50%;
+  border: 1px solid rgba(232,70,10,0.2);
+}
+
+.role-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--orange2);
+  margin-bottom: 40px;
+  animation: fadeUp .5s both;
+}
+.role-label span { color: rgba(245,242,236,0.3); }
+
+h1 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(52px, 8vw, 100px);
+  line-height: .88;
+  letter-spacing: -3px;
+  margin-bottom: 32px;
+  animation: fadeUp .7s .05s both;
+}
+h1 em {
+  display: block;
+  font-style: normal;
+  color: var(--orange2);
+}
+
+.hero-tagline {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-size: clamp(15px, 2.2vw, 20px);
+  color: rgba(245,242,236,0.65);
+  max-width: 420px;
+  line-height: 1.55;
+  animation: fadeUp .7s .1s both;
+}
+.hero-tagline strong { color: var(--bg); font-style: normal; font-family: 'DM Mono', monospace; font-size: 90%; }
+
+.hero-contacts {
+  margin-top: 48px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  animation: fadeUp .7s .2s both;
+}
+.hctag {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  padding: 5px 12px;
+  border: 1px solid rgba(245,242,236,0.2);
+  color: rgba(245,242,236,0.5);
+  transition: all .2s;
+}
+.hctag:hover { border-color: var(--orange2); color: var(--orange2); }
+
+/* right */
+.hero-right {
+  padding: 56px 52px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  animation: fadeUp .7s .15s both;
+}
+
+.hr-eyebrow {
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 14px;
+}
+
+.opener {
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(16px, 2vw, 21px);
+  line-height: 1.65;
+  color: var(--ink);
+  margin-bottom: 28px;
+}
+.opener strong { font-style: normal; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 90%; }
+
+.stat-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  border: 1px solid var(--ink);
+  margin-top: 28px;
+}
+.stat {
+  padding: 20px 18px;
+  background: var(--cream);
+  border-right: 1px solid var(--ink);
+}
+.stat:nth-child(even) { border-right: none; }
+.stat:nth-child(3), .stat:nth-child(4) { border-top: 1px solid var(--ink); }
+
+.stat-n {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  color: var(--orange);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.stat-l {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: var(--mid);
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.hero-right-bottom {
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  margin-top: 28px;
+}
+
+.pitch-truth {
+  font-family: 'Instrument Serif', serif;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--mid);
+  line-height: 1.7;
+}
+.pitch-truth::before { content: '"'; color: var(--orange); font-size: 18px; }
+.pitch-truth::after  { content: '"'; color: var(--orange); font-size: 18px; }
+
+@keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+
+/* ─── BODY ─── */
+.body { display: grid; grid-template-columns: 240px 1fr; }
+
+/* ─── SIDEBAR ─── */
+aside {
+  background: var(--cream);
+  border-right: 1px solid var(--ink);
+  padding: 48px 26px;
+  position: relative;
+}
+
+.ab { margin-bottom: 40px; }
+.al {
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.si { display:flex; gap:10px; align-items:flex-start; margin-bottom:10px; }
+.sd { width:4px; height:4px; border-radius:50%; background:var(--ink); flex-shrink:0; margin-top:7px; }
+.st { font-size:12px; color:var(--mid); line-height:1.55; }
+.st strong { color: var(--ink); font-weight:400; }
+
+.edu-name { font-family:'Syne',sans-serif; font-size:12px; font-weight:700; color:var(--ink); margin-bottom:3px; }
+.edu-deg  { font-size:11px; color:var(--orange); line-height:1.5; }
+.edu-det  { font-size:10px; color:var(--mid); margin-top:2px; }
+
+.ach { font-size:11px; color:var(--mid); margin-bottom:9px; padding-left:14px; position:relative; line-height:1.5; }
+.ach::before { content:'↗'; position:absolute; left:0; color:var(--orange); font-size:10px; }
+
+/* language block */
+.lang-block {
+  border: 1px solid var(--ink);
+  padding: 16px;
+  background: var(--bg);
+}
+.lang-label { font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--mid); margin-bottom:12px; }
+.lang-item  { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; font-size:11px; }
+.lang-name  { color:var(--ink); }
+.lang-level { font-size:9px; letter-spacing:1px; color:var(--orange); background:rgba(232,70,10,0.08); padding:2px 7px; border:1px solid rgba(232,70,10,0.2); }
+.lang-bar   { height:2px; background:var(--faint); margin-top:4px; border-radius:1px; }
+.lang-fill  { height:100%; background:var(--orange); border-radius:1px; }
+
+/* why box */
+.why-box {
+  background: var(--ink);
+  color: var(--bg);
+  padding: 16px;
+  margin-top: 32px;
+}
+.why-q { font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--orange2); margin-bottom:10px; }
+.why-a { font-family:'Instrument Serif',serif; font-size:12.5px; font-style:italic; color:rgba(245,242,236,0.75); line-height:1.65; }
+
+/* ─── MAIN ─── */
+main { padding: 52px 52px 80px; }
+
+.sec { margin-bottom: 60px; }
+.sh {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 12px;
+  margin-bottom: 30px;
+}
+.sn { font-size:9px; letter-spacing:2px; color:var(--orange); }
+.st2 { font-family:'Syne',sans-serif; font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
+.stag { font-size:9px; color:var(--mid); letter-spacing:1px; margin-left:auto; font-style:italic; }
+
+/* pitch cards */
+.pitch-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:1px; background:var(--line); border:1px solid var(--ink); }
+
+.pitch-card {
+  background: var(--card);
+  padding: 24px 22px;
+  position: relative;
+  transition: background .2s;
+}
+.pitch-card:hover { background: var(--cream); }
+.pitch-card.hot { background: var(--ink); color: var(--bg); }
+.pitch-card.hot:hover { background: #2a2520; }
+
+.pc-label { font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--orange); margin-bottom:10px; }
+.pitch-card.hot .pc-label { color: var(--orange2); }
+.pc-head  { font-family:'Syne',sans-serif; font-size:13.5px; font-weight:700; line-height:1.3; margin-bottom:10px; color:var(--ink); }
+.pitch-card.hot .pc-head { color: var(--bg); }
+.pc-body  { font-size:12px; color:var(--mid); line-height:1.7; }
+.pitch-card.hot .pc-body { color:rgba(245,242,236,0.65); }
+.pc-proof { font-size:11px; margin-top:12px; padding-top:10px; border-top:1px solid var(--faint); color:var(--orange); font-style:italic; }
+.pitch-card.hot .pc-proof { border-top-color:rgba(232,70,10,0.3); }
+
+/* experience */
+.role { margin-bottom:40px; padding-bottom:40px; border-bottom:1px dashed var(--line); }
+.role:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+
+.rt   { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:6px; margin-bottom:4px; }
+.rtitle { font-family:'Syne',sans-serif; font-size:12px; font-weight:700; }
+.rdates { font-size:10px; color:var(--mid); }
+.rorg   { font-size:10px; color:var(--orange); letter-spacing:1px; text-transform:uppercase; margin-bottom:14px; }
+
+.blist { list-style:none; }
+.blist li { font-size:13px; color:var(--mid); line-height:1.8; padding-left:18px; position:relative; margin-bottom:6px; }
+.blist li::before { content:'—'; position:absolute; left:0; color:var(--ink); font-size:11px; }
+.blist li strong { color:var(--ink); font-weight:400; }
+
+/* creator understanding */
+.creator-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.cr-card {
+  background: var(--cream);
+  border:1px solid var(--line);
+  padding:22px 20px;
+  transition: border-color .2s;
+}
+.cr-card:hover { border-color:var(--ink); }
+.cr-label { font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--orange); margin-bottom:10px; }
+.cr-title { font-family:'Syne',sans-serif; font-size:13px; font-weight:700; margin-bottom:8px; }
+.cr-body  { font-size:12px; color:var(--mid); line-height:1.7; }
+
+/* the ask */
+.ask-block {
+  background: var(--ink);
+  color: var(--bg);
+  padding: 36px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  border: none;
+}
+.ask-left { }
+.ask-label { font-size:9px; letter-spacing:3px; text-transform:uppercase; color:var(--orange2); margin-bottom:16px; }
+.ask-text {
+  font-family:'Instrument Serif',serif;
+  font-size:clamp(16px,2vw,22px);
+  font-style:italic;
+  line-height:1.6;
+  color: rgba(245,242,236,0.85);
+}
+.ask-text strong { font-style:normal; font-family:'Syne',sans-serif; color:var(--bg); font-size:85%; }
+.ask-right { display:flex; flex-direction:column; justify-content:center; gap:12px; }
+.ask-check {
+  display:flex; gap:12px; align-items:flex-start;
+  font-size:12px; color:rgba(245,242,236,0.6); line-height:1.5;
+}
+.ask-dot { width:6px;height:6px;border-radius:50%;background:var(--orange2);flex-shrink:0;margin-top:5px; }
+.ask-check strong { color:var(--bg); font-weight:400; }
+
+/* responsive */
+@media (max-width:900px) {
+  .hero { grid-template-columns:1fr; }
+  .hero-left { border-right:none; border-bottom:1px solid var(--line); min-height:auto; padding:40px 24px; }
+  .hero-right { padding:40px 24px; }
+  .body { grid-template-columns:1fr; }
+  aside { border-right:none; border-bottom:1px solid var(--line); }
+  main { padding:40px 24px 60px; }
+  .creator-grid { grid-template-columns:1fr; }
+  .ask-block { grid-template-columns:1fr; gap:24px; }
+}
+
+/* reveal */
+.reveal { opacity:0; transform:translateY(16px); transition: opacity .5s ease, transform .5s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker">
+  <span class="t-track">
+    &nbsp;&nbsp;&nbsp;BRAND PARTNERSHIPS EXECUTIVE &nbsp;·&nbsp; MONK-E &nbsp;·&nbsp; CREATOR ECONOMY &nbsp;·&nbsp; PITCH · CLOSE · REPEAT &nbsp;·&nbsp; ENGLISH + HINDI &nbsp;·&nbsp; NO IS JUST THE START OF THE CONVERSATION &nbsp;·&nbsp; PSYCHOLOGY × SALES &nbsp;·&nbsp; DIYA TANTIA &nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;BRAND PARTNERSHIPS EXECUTIVE &nbsp;·&nbsp; MONK-E &nbsp;·&nbsp; CREATOR ECONOMY &nbsp;·&nbsp; PITCH · CLOSE · REPEAT &nbsp;·&nbsp; ENGLISH + HINDI &nbsp;·&nbsp; NO IS JUST THE START OF THE CONVERSATION &nbsp;·&nbsp; PSYCHOLOGY × SALES &nbsp;·&nbsp; DIYA TANTIA &nbsp;·&nbsp;
+  </span>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-left">
+    <div>
+      <div class="role-label">Brand Partnerships Executive <span>·</span> Monk-E</div>
+      <h1>DIYA<br><em>TANTIA</em></h1>
+      <p class="hero-tagline">
+        Writes the pitch. Makes the call. Follows up until it becomes a yes — or a <strong>better</strong> yes.
+        Psychology background means knowing <strong>why people say no</strong> before working out how to turn it.
+      </p>
+    </div>
+    <div class="hero-contacts">
+      <span class="hctag">diyatantia@gmail.com</span>
+      <span class="hctag">+91 63826 49880</span>
+      <span class="hctag">linkedin.com/in/diyatantia</span>
+      <span class="hctag">Coimbatore</span>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div>
+      <div class="hr-eyebrow">Why this role, why now</div>
+      <p class="opener">
+        I've spent two years understanding <strong>why people engage</strong> — why they click, share, donate, follow, buy. I've put that to work in fundraising, campaign messaging, and promotional copy that moved audiences. Now I want to put it to work <strong>closing deals</strong> in the space I actually care about: creators and brands.
+      </p>
+      <p class="opener" style="margin-top:0">
+        I'm not looking for a job where I wait to be told what to do. I want to chase numbers, own a pipeline, and build real partnerships — the kind that make both sides look good.
+      </p>
+
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-n">₹25K+</div>
+          <div class="stat-l">Raised via narrative-driven donor outreach</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">+30%</div>
+          <div class="stat-l">Participation growth through targeted campaign work</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">+10%</div>
+          <div class="stat-l">Audience engagement through copy and positioning shifts</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">2</div>
+          <div class="stat-l">Fluent languages — English & Hindi — ready for any call</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right-bottom">
+      <p class="pitch-truth">The best pitch isn't the loudest one. It's the one that lands because you understood what the other person actually needed.</p>
+    </div>
+  </div>
+</header>
+
+<!-- BODY -->
+<div class="body">
+
+<!-- SIDEBAR -->
+<aside>
+
+  <div class="ab">
+    <div class="al">What I bring</div>
+    <div class="si"><div class="sd"></div><span class="st">Audience insight & persuasion strategy</span></div>
+    <div class="si"><div class="sd"></div><span class="st">Outreach copy & pitch framing</span></div>
+    <div class="si"><div class="sd"></div><span class="st">Campaign communication & positioning</span></div>
+    <div class="si"><div class="sd"></div><span class="st">Stakeholder & community engagement</span></div>
+    <div class="si"><div class="sd"></div><span class="st">Public speaking & presentation</span></div>
+    <div class="si"><div class="sd"></div><span class="st">Brand narrative & tone crafting</span></div>
+    <div class="si"><div class="sd"></div><span class="st">Consumer behaviour frameworks</span></div>
+    <div class="si"><div class="sd"></div><span class="st">Fast-cycle content & real-time execution</span></div>
+  </div>
+
+  <div class="ab">
+    <div class="al">Languages</div>
+    <div class="lang-block">
+      <div class="lang-label">Fluency</div>
+      <div class="lang-item">
+        <span class="lang-name">English</span>
+        <span class="lang-level">Native</span>
+      </div>
+      <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+      <div style="margin-top:12px"></div>
+      <div class="lang-item">
+        <span class="lang-name">Hindi</span>
+        <span class="lang-level">Fluent</span>
+      </div>
+      <div class="lang-bar"><div class="lang-fill" style="width:88%"></div></div>
+      <div style="margin-top:6px; font-size:10px; color:var(--mid)">Trinity College London — Communication Skills Level 6</div>
+    </div>
+  </div>
+
+  <div class="ab">
+    <div class="al">Education</div>
+    <div class="edu-name">FLAME University</div>
+    <div class="edu-deg">B.A. Psychology<br>Minor: Advertising & Branding</div>
+    <div class="edu-det">2023 – 2026 · CGPA 7.41</div>
+    <div style="margin-top:12px; font-size:11px; color:var(--mid)">Relevant: Consumer Behaviour, Social Psychology (Persuasion & Influence), Advertising Strategy, Media Psychology</div>
+  </div>
+
+  <div class="ab">
+    <div class="al">Achievements</div>
+    <div class="ach">Communication Skills Level 6 — Trinity College London</div>
+    <div class="ach">High Commendation — SIMUN 2018</div>
+    <div class="ach">1st Place — AATMA Event, Tattva Psychology Fest</div>
+  </div>
+
+  <div class="why-box">
+    <div class="why-q">On hearing "no"</div>
+    <div class="why-a">No tells me what they haven't been convinced of yet. That's just a brief I haven't cracked. I'll be back with a better angle.</div>
+  </div>
+
+</aside>
+
+<!-- MAIN -->
+<main>
+
+  <!-- 01: WHY I CAN SELL IN THE CREATOR SPACE -->
+  <div class="sec reveal">
+    <div class="sh">
+      <span class="sn">01</span>
+      <span class="st2">Why I Can Sell in the Creator Space</span>
+      <span class="stag">psychology × persuasion × platform fluency</span>
+    </div>
+
+    <div class="pitch-grid">
+
+      <div class="pitch-card hot reveal">
+        <div class="pc-label">Core Advantage</div>
+        <div class="pc-head">I study why people say yes — then I use it</div>
+        <div class="pc-body">Social Psychology (Persuasion & Influence), Consumer Behaviour, Media Psychology — these aren't soft electives. They're the mechanics of why a pitch lands or doesn't. I know the difference between a hook and a manipulation, and I know how to use the former without the latter.</div>
+        <div class="pc-proof">↗ Applied in fundraising, campaign outreach, event promotions — always moving real numbers.</div>
+      </div>
+
+      <div class="pitch-card reveal">
+        <div class="pc-label">Creator Economy Fluency</div>
+        <div class="pc-head">I understand creators. I also understand brands. I can translate between them.</div>
+        <div class="pc-body">I've built brand strategy (Tanishq brief, luxury restaurant positioning), written reel scripts, developed influencer scripts, and crafted audience-first campaigns. I know what a creator needs to feel the deal is right — and what a brand needs to sign off on it.</div>
+        <div class="pc-proof">↗ Not just a fan of the space — I've worked both sides of the brief.</div>
+      </div>
+
+      <div class="pitch-card reveal">
+        <div class="pc-label">Pitch Construction</div>
+        <div class="pc-head">The pitch is a piece of writing. I write well under pressure.</div>
+        <div class="pc-body">Decks, hooks, follow-up copy, one-liners that unlock a conversation — I've done all of it in campaign contexts. Condensing a complex proposition into something that makes someone stop scrolling and pay attention is exactly what I do. Sales is just a more direct version of that.</div>
+        <div class="pc-proof">↗ See: anti-trolling campaign, self-sell memes, donor outreach copy that generated ₹25K+.</div>
+      </div>
+
+      <div class="pitch-card reveal">
+        <div class="pc-label">Resilience</div>
+        <div class="pc-head">I've been ignored. I've been told no. I've followed up anyway.</div>
+        <div class="pc-body">Two years of campaign fundraising means chasing people who didn't reply, re-targeting audiences who disengaged, and reframing asks that weren't working. I didn't wait to be told. I diagnosed the problem and tried again. That's the only real sales skill that matters long-term.</div>
+        <div class="pc-proof">↗ Consistent engagement growth across every role, not just a one-off spike.</div>
+      </div>
+
+      <div class="pitch-card reveal">
+        <div class="pc-label">Juggling Complexity</div>
+        <div class="pc-head">Calls, decks, negotiations, follow-ups — simultaneously, not sequentially</div>
+        <div class="pc-body">As FLAME Fashion Club Director, I ran promotional strategy, copy, coordination, and brand direction across a full event cycle — at the same time. As a Campaigns Fellow, I managed digital execution end-to-end while maintaining campaign consistency. I don't need sequential structure to do good work.</div>
+        <div class="pc-proof">↗ 30% participation increase. ₹25K+ fundraised. Both required holding many things at once.</div>
+      </div>
+
+      <div class="pitch-card reveal">
+        <div class="pc-label">Number Mindset</div>
+        <div class="pc-head">I track what I do against outcomes. Always.</div>
+        <div class="pc-body">Every piece of communication I've produced has been tied to a result — engagement rate, money raised, participation count. I don't write for the sake of it. I write to move a number. Partnerships work the same way: not just the relationship, but what the relationship delivers.</div>
+        <div class="pc-proof">↗ 10% engagement lift, 30% participation growth, ₹25K raised — all from targeted communication work.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 02: EXPERIENCE -->
+  <div class="sec reveal">
+    <div class="sh">
+      <span class="sn">02</span>
+      <span class="st2">Experience</span>
+    </div>
+
+    <div class="role reveal">
+      <div class="rt">
+        <div class="rtitle">Campaigns Fellow</div>
+        <div class="rdates">2020 – 2022</div>
+      </div>
+      <div class="rorg">Make a Difference — Coimbatore</div>
+      <ul class="blist">
+        <li>Wrote and executed <strong>outreach copy</strong> to move donor audiences from awareness to action — the same pipeline logic as a brand deal</li>
+        <li>Contributed to fundraising that generated <strong>₹25,000+</strong> through structured narrative positioning and consistent follow-through</li>
+        <li>Grew audience engagement by <strong>10%</strong> by shifting tone: less broadcast, more conversation — a lesson that applies directly to partnership outreach</li>
+        <li>Led digital communication end-to-end — <strong>strategy, copy, execution, measurement</strong>, no handholding required</li>
+      </ul>
+    </div>
+
+    <div class="role reveal">
+      <div class="rt">
+        <div class="rtitle">Director — Promotional Strategy</div>
+        <div class="rdates">2024 – 2025</div>
+      </div>
+      <div class="rorg">FLAME Fashion Club</div>
+      <ul class="blist">
+        <li>Owned all <strong>public-facing communication</strong> — event promotions, social campaigns, audience engagement across the full cycle</li>
+        <li>Increased participation by <strong>30%</strong> through sharper hooks, audience-first messaging, and consistent brand tone</li>
+        <li>Managed <strong>multiple workstreams simultaneously</strong> — messaging, digital execution, brand direction — across large-scale events</li>
+        <li>No waiting to be told. Identified gaps, proposed solutions, executed independently.</li>
+      </ul>
+    </div>
+
+    <div class="role reveal">
+      <div class="rt">
+        <div class="rtitle">Researcher & Documentary Scriptwriter</div>
+        <div class="rdates">2024 – 2025</div>
+      </div>
+      <div class="rorg">Discover India Programme — FLAME University</div>
+      <ul class="blist">
+        <li>Conducted <strong>stakeholder interviews</strong> to extract resonant narratives — same skill required for creator relationship development</li>
+        <li>Translated dense research into <strong>accessible, compelling storytelling</strong> for a public-facing documentary</li>
+        <li>Led scripting, thematic positioning, and narrative arc — from brief to final output</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 03: HOW I UNDERSTAND THE SPACE -->
+  <div class="sec reveal">
+    <div class="sh">
+      <span class="sn">03</span>
+      <span class="st2">How I Understand Creators & Brands</span>
+      <span class="stag">the knowledge that makes partnerships actually work</span>
+    </div>
+
+    <div class="creator-grid">
+      <div class="cr-card reveal">
+        <div class="cr-label">Creator Side</div>
+        <div class="cr-title">What makes a creator say yes to a partnership</div>
+        <div class="cr-body">Brand fit, audience trust, creative control, and a deal that doesn't ask them to compromise their voice. I've written influencer scripts, developed platform-native campaigns, and built brand identities — I understand why a creator would decline a partnership that feels off, and how to frame an opportunity that doesn't.</div>
+      </div>
+      <div class="cr-card reveal">
+        <div class="cr-label">Brand Side</div>
+        <div class="cr-title">What makes a brand sign off on a partnership</div>
+        <div class="cr-body">ROI, audience alignment, and a clear story they can take to the next internal meeting. I've built consumer insight briefs, positioned luxury brands, and developed full campaign strategies. I know how brand managers think — and how to give them the ammunition they need to say yes.</div>
+      </div>
+      <div class="cr-card reveal">
+        <div class="cr-label">Platform Fluency</div>
+        <div class="cr-title">I live on the platforms where this plays out</div>
+        <div class="cr-body">Meme formats, reel mechanics, BeReal activations, X virality, campaign timing — I've studied and worked with all of these. Knowing when a moment peaks and when it's cringe isn't a soft skill in the creator space. It's what separates a pitch that lands from one that misses by a week.</div>
+      </div>
+      <div class="cr-card reveal">
+        <div class="cr-label">The Negotiation Layer</div>
+        <div class="cr-title">How persuasion psychology applies to deal-making</div>
+        <div class="cr-body">Social proof, reciprocity, framing, loss aversion — these aren't tricks, they're the structure of every negotiation. My formal training in persuasion and influence (Social Psychology, Media Psychology) means I understand the mechanics of objection handling, not just the instinct.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04: THE ASK -->
+  <div class="sec reveal">
+    <div class="sh">
+      <span class="sn">04</span>
+      <span class="st2">The Ask</span>
+    </div>
+
+    <div class="ask-block">
+      <div class="ask-left">
+        <div class="ask-label">In plain terms</div>
+        <p class="ask-text">
+          Give me a pipeline and a target. I'll pitch, follow up, and close. I'll be honest when a deal isn't right — and I'll be relentless when it is. I <strong>don't need to be chased</strong> to do the work. The numbers matter to me too.
+        </p>
+        <p class="ask-text" style="margin-top:18px">
+          I'm a second-year student who has spent two years studying <strong>why humans make decisions</strong> and applying it to real campaigns that moved real outcomes. The creator and media space is where I want to build. Monk-E is where I want to start.
+        </p>
+      </div>
+      <div class="ask-right">
+        <div class="ask-label">What you asked for — what I bring</div>
+        <div class="ask-check"><div class="ask-dot"></div><span><strong>Pitch, follow up, close without being told</strong> — done this across fundraising and campaigns, independently</span></div>
+        <div class="ask-check"><div class="ask-dot"></div><span><strong>Chasing targets & making numbers move</strong> — ₹25K raised, 30% growth, 10% engagement lift</span></div>
+        <div class="ask-check"><div class="ask-dot"></div><span><strong>English + Hindi fluency</strong> — Trinity Level 6, confident in both</span></div>
+        <div class="ask-check"><div class="ask-dot"></div><span><strong>Understands creators & brands</strong> — both sides of the brief, formally and practically</span></div>
+        <div class="ask-check"><div class="ask-dot"></div><span><strong>Calls, decks, negotiations simultaneously</strong> — managed this as Director and Campaigns Fellow</span></div>
+        <div class="ask-check"><div class="ask-dot"></div><span><strong>No means sharpen the next pitch</strong> — this is literally how I'm wired</span></div>
+      </div>
+    </div>
+  </div>
+
+</main>
+</div>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 40);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.06 });
+reveals.forEach(r => obs.observe(r));
+</script>
+</body>
+</html>
